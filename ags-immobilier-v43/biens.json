@@ -1,5 +1,53 @@
 [
   {
+    "id": "bien-1797936381468",
+    "titre": "Cannes – Broussailles",
+    "soustitre": "Broussailles — Cannes",
+    "type": "appartement",
+    "ville": "Cannes",
+    "villeFilter": "Cannes",
+    "prix": "430 000 €",
+    "prixBrut": 430000,
+    "badge": "Nouveau",
+    "mainPhoto": "https://res.cloudinary.com/df15yd65n/image/upload/v1797936325/rlb5lap6hlr24b2ua89t.png",
+    "photos": [
+      "https://res.cloudinary.com/df15yd65n/image/upload/v1797936325/rlb5lap6hlr24b2ua89t.png",
+      "https://res.cloudinary.com/df15yd65n/image/upload/v1797936330/nzwxeoz25khplcmm4cop.png",
+      "https://res.cloudinary.com/df15yd65n/image/upload/v1797936293/hyuyqxdyymele89hejmh.png",
+      "https://res.cloudinary.com/df15yd65n/image/upload/v1797936310/eut8tyrwes46by7tqooc.png",
+      "https://res.cloudinary.com/df15yd65n/image/upload/v1797936335/ema2cyjzejijja2jtlkc.png"
+    ],
+    "caracteristiques": {
+      "surface": "57",
+      "pieces": "2"
+    },
+    "accroche": "Cannes – 2 pièces de 57 m² avec vue mer, piscine et gardien",
+    "description": "AGS Immobilier vous propose ce bel appartement de 2 pièces de 57 m², situé au premier étage avec ascenseur d'une résidence de standing avec piscine et gardien, dans le secteur des Broussailles à Cannes.\n\nBénéficiant d'une exposition sud-est et d'une agréable vue mer, cet appartement vous permettra notamment d'admirer les célèbres feux d'artifice de la baie de Cannes.\n\nLe bien se compose d'un séjour lumineux, d'une cuisine indépendante, d'une chambre et d'une salle d'eau. Il dispose également de la climatisation.\n\nQuelques travaux de rafraîchissement sont à prévoir, offrant la possibilité de personnaliser l'appartement selon vos envies.\n\nUne cave complète ce bien.\n\nSitué à proximité de l'hôpital de Cannes et des commodités, cet appartement vendu libre constitue un bien idéal pour une résidence principale ou secondaire.\n\nPrix de vente : 430 000 € honoraires d'agence inclus.\n\nPour tout renseignement complémentaire ou pour organiser une visite, contactez AGS Immobilier.\n\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.",
+    "equipements": [
+      "Ascenseur",
+      "Cave",
+      "Terrasse",
+      "Piscine",
+      "Climatisation",
+      "Lumineux",
+      "Vue mer",
+      "Digicode / Interphone",
+      "Proche écoles"
+    ],
+    "dpe": "D",
+    "ges": "C",
+    "rente": "",
+    "surface": "57",
+    "pieces": "2",
+    "chambres": "1",
+    "etage": "1er",
+    "exposition": "Vue mer",
+    "annee": "",
+    "ref": "",
+    "agent": "philippe",
+    "actif": true
+  },
+  {
     "id": "bien-1795185033322",
     "titre": "Tanneron – Village",
     "soustitre": "Mairie — Tanneron",
